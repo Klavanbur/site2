@@ -217,13 +217,34 @@
         }
         .cta-box h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 0.6rem; }
         .cta-box p { color: rgba(255,255,255,0.85); margin-bottom: 1.75rem; }
-        .btn-tg-big {
-            display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
-            background: #fff; color: var(--primary-dark);
-            padding: 1rem 2rem; border-radius: 12px; font-weight: 700; font-size: 1.05rem;
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-        .btn-tg-big:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(0,0,0,0.2); }
+       .cta-actions {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.95rem 1.5rem;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 0.98rem;
+    color: #fff !important;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cta-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.cta-btn.tel { background: var(--primary-dark); }
+.cta-btn.wa { background: #25D366; }
+.cta-btn.tg { background: #2AABEE; }
         .cta-note { margin-top: 1rem; font-size: 0.85rem; color: rgba(255,255,255,0.75); }
 
         /* Footer */
@@ -276,7 +297,7 @@
                     <li><a href="#faq">Вопросы</a></li>
                 </ul>
             </nav>
-            <a href="https://t.me/klavanbur" target="_blank" rel="noopener" class="btn btn-primary">Записаться</a>
+            <a href="#contact" class="btn btn-primary">Записаться</a>
             <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
                 <span></span><span></span><span></span>
             </button>
@@ -290,7 +311,7 @@
                 <h1>Лечение зубов <span>без боли и страха</span></h1>
                 <p class="hero-lead">Современное оборудование, аккуратные врачи и честные цены. Запишитесь в Telegram — подберём удобное время за пару сообщений.</p>
                 <div class="hero-actions">
-                    <a href="https://t.me/klavanbur" target="_blank" rel="noopener" class="btn btn-primary">Записаться в Telegram</a>
+                   <a href="#contact" class="btn btn-primary">Записаться на приём</a>
                     <a href="#prices" class="btn btn-outline">Посмотреть цены</a>
                 </div>
                 <ul class="hero-points">
@@ -374,7 +395,7 @@
                 </div>
             </div>
             <div class="price-cta">
-                <a href="https://t.me/klavanbur" target="_blank" rel="noopener" class="btn btn-primary">Уточнить цену в Telegram</a>
+              <a href="#contact" class="btn btn-primary">Уточнить стоимость</a>
             </div>
         </div>
     </section>
@@ -432,12 +453,11 @@
             <div class="cta-box">
                 <h2>Нужна консультация?</h2>
                 <p>Напишите нам в Telegram — ответим и подберём удобное время визита.</p>
-                <a href="https://t.me/klavanbur" target="_blank" rel="noopener" class="btn-tg-big">
-                    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
-                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
-                    </svg>
-                    Написать в Telegram
-                </a>
+               <div class="cta-actions">
+    <a href="tel:+799936774701" class="cta-btn tel">📞 Позвонить</a>
+    <a href="https://wa.me/79936774701" target="_blank" rel="noopener" class="cta-btn wa">WhatsApp</a>
+    <a href="https://t.me/klavanbur" target="_blank" rel="noopener" class="cta-btn tg">Telegram</a>
+</div>
                 <div class="cta-note">Отвечаем лично, обычно в течение 15 минут</div>
             </div>
         </div>
